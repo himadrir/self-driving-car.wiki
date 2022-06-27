@@ -1,0 +1,26 @@
+Welcome to the self-driving-car wiki!
+
+**MOTIVATION FOR THIS PROJECT:**
+Being a hardcore F1 fan, cars intrigue me a lot. I came across JetRacer and F1Tenth competitions after some hours of digging looking for some car related project, which are basically autonomous car racing using various sensors like LiDAR, stereo camera, etc.
+
+https://f1tenth.org/ <br />
+https://github.com/NVIDIA-AI-IOT/jetracer <br />
+
+**WHAT'S UP SO FAR?**
+However the thing that held me back from building one asap was BUDGET. All of the list of parts, for both the type of cars run above 500$(about a 1000$+ from F1Tenth model and 650$ for JetRacer). However the project was too interesting to pass, something had to be done!
+The parts that costed the most was the car itself 450$-600$ for the recommended car(F1Tenth recommended setup). The Jetracer platform seemed too small to tinker around with later. A bit more digging let me to this awesome thing!<br />
+
+[3D Printed Car!!!](https://cults3d.com/en/3d-model/game/r-c-buggy-v1)<br />
+
+ I had a printer so just had to pay 3$ for the files and 100hrs of printing here's the beast!<br />
+![IMG_1128](https://user-images.githubusercontent.com/89988896/175996344-a976b5a1-3f38-463c-aad0-9fb198a8a6a1.jpg)
+
+Total cost came out to be 100$ including filament, shocks, screws, nuts and some miscellaneous items.
+I am using the Surpass Hobby 540 Brushed Motor+ESC combo from [here](https://rcprinter.com/products/540-motor-60a-esc-combo-kit).
+I already had a Jetson Nano 4gb along with its camera, so I decided to try the [JetRacer setup](https://github.com/NVIDIA-AI-IOT/jetracer/blob/master/docs/tamiya/bill_of_materials.md), as it required almost the same parts(other than few extras, RC multiplexer switch, I2C PWM driver).<br />
+In total the cost came around to be less than 200$. With the remaining electronics ordered I decided to take the car for a spin. I was pretty surprised the car held up well, I would say the worst damage was broken shafts, which luckily I had printed extras so no downtime for fun! 😄 
+
+UPDATE 27/06/2022:
+The electronics came before the start of this weekend so I could get building, yaaay! Well I hadn't figured this but the electronics would need some mounting and the mounting plates suggested as part of the JetRacer build would fit my car! Well time to design some mounting plates on SolidWorks with no idea how to use Solidworks! 😆
+Lots of YOUTUB-ING AND YOUTUB-ING we have something!
+ 
