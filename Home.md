@@ -22,5 +22,13 @@ In total the cost came around to be less than 200$. With the remaining electroni
 
 **UPDATE 27/06/2022:**<br />
 The electronics came before the start of this weekend so I could get building, yaaay! Well I hadn't figured this but the electronics would need some mounting and the mounting plates suggested as part of the JetRacer build would fit my car! Well time to design some mounting plates on SolidWorks with no idea how to use Solidworks! 😆
-Lots of YOUTUB-ING AND YOUTUB-ING we have something!
- 
+Lots of YOUTUB-ING AND YOUTUB-ING we have something!<br />
+Final CAD for the mounting board looks something like this:
+![image](https://user-images.githubusercontent.com/89988896/176017091-65067bfd-5edb-4a1a-984f-bd9b858f4b2f.png)
+
+<br />mounting board v1 with the Car, realizing a lot of mistakes were made
+![IMG_1446](https://user-images.githubusercontent.com/89988896/176017174-512b8908-b19c-4df3-ba49-77d07e2b8531.jpg)
+<br />
+Revision of boards:
+![IMG_1458](https://user-images.githubusercontent.com/89988896/176016548-19b4a47c-c38f-4a48-9bf2-231f03da7bb9.jpg)
+<br /> After 4 iteration I got almost how I wanted the mount to be. If I had a bit more SolidWorks experience would have really sped up the process from 12hrs to maybe couple of hours, and also I really need to get a digital calipers and not use a standard scale to measure everything 🤣 
