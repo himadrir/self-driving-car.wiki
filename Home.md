@@ -20,7 +20,7 @@ I am using the Surpass Hobby 540 Brushed Motor+ESC combo from [here](https://rcp
 I already had a Jetson Nano 4gb along with its camera, so I decided to try the [JetRacer setup](https://github.com/NVIDIA-AI-IOT/jetracer/blob/master/docs/tamiya/bill_of_materials.md), as it required almost the same parts(other than few extras, RC multiplexer switch, I2C PWM driver).<br />
 In total the cost came around to be less than 200$. With the remaining electronics ordered I decided to take the car for a spin. I was pretty surprised the car held up well, I would say the worst damage was broken shafts, which luckily I had printed extras so no downtime for fun! 😄 
 
-UPDATE 27/06/2022:
+**UPDATE 27/06/2022:**<br />
 The electronics came before the start of this weekend so I could get building, yaaay! Well I hadn't figured this but the electronics would need some mounting and the mounting plates suggested as part of the JetRacer build would fit my car! Well time to design some mounting plates on SolidWorks with no idea how to use Solidworks! 😆
 Lots of YOUTUB-ING AND YOUTUB-ING we have something!
  
