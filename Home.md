@@ -36,4 +36,6 @@ Revision of boards:
 **UPDATE 29/06/2022:**<br />
 <br />
 ![IMG_1455](https://user-images.githubusercontent.com/89988896/176365991-55cddabf-e3d7-4235-b5c5-426831faefc3.jpg)
-So everything together looks good! I had few parts off a Sparkfun qwiic kit left which I used to rewire to get the I2C connection for the servo multiplexer that the Jetson will use to control the servo(for steering) and the motor(for throttle). For now I'll be using the JetRacer software for the Jetson to test the system.
+So everything together looks good! I had few parts off a Sparkfun qwiic kit left which I used to rewire to get the I2C connection for the servo multiplexer that the Jetson will use to control the servo(for steering) and the motor(for throttle). For now I'll be using the JetRacer software for the Jetson to test the system. So the next tasks would be primarily:<br />
+* Design mount for the IMX219-MIPI-camera 
+* Get JetRacer example running
