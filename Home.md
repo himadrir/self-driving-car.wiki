@@ -32,3 +32,8 @@ Final CAD for the mounting board looks something like this:
 Revision of boards:
 ![IMG_1458](https://user-images.githubusercontent.com/89988896/176016548-19b4a47c-c38f-4a48-9bf2-231f03da7bb9.jpg)
 <br /> After 4 iteration I got almost how I wanted the mount to be. If I had a bit more SolidWorks experience would have really sped up the process from 12hrs to maybe couple of hours, and also I really need to get a digital calipers and not use a standard scale to measure everything 🤣 
+
+**UPDATE 29/06/2022:**<br />
+<br />
+![IMG_1455](https://user-images.githubusercontent.com/89988896/176365991-55cddabf-e3d7-4235-b5c5-426831faefc3.jpg)
+So everything together looks good! I had few parts off a Sparkfun qwiic kit left which I used to rewire to get the I2C connection for the servo multiplexer that the Jetson will use to control the servo(for steering) and the motor(for throttle). For now I'll be using the JetRacer software for the Jetson to test the system.
