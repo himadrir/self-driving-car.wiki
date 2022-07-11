@@ -39,3 +39,18 @@ Revision of boards:
 So everything together looks good! I had few parts off a Sparkfun qwiic kit left which I used to rewire to get the I2C connection for the servo multiplexer that the Jetson will use to control the servo(for steering) and the motor(for throttle). For now I'll be using the JetRacer software for the Jetson to test the system. So the next tasks would be primarily:<br />
 * Design mount for the IMX219-MIPI-camera 
 * Get JetRacer example running
+
+**UPDATE 10/07/2022:**<br />
+It has been a while since I posted an update. A lot of things were done.<br />
+![jetson cam mount](https://user-images.githubusercontent.com/89988896/178183559-1e716d5e-b0f6-4f70-b19f-9582179734cd.png)
+<br />
+The MIPI Camera mount for the car
+<br />
+<br />
+Installing JetRacer was a breeze. It is pretty well documented [here](https://github.com/NVIDIA-AI-IOT/jetracer)
+I ran the examples to test the hardware, which worked without any issue. Next was running the interactive regression notebook provided by JetRacer to train your JetRacer. The UI is like this:
+
+![ui photo](https://user-images.githubusercontent.com/89988896/178184060-51fa2f54-8b4d-4ca5-bd97-d6b4964f3ad1.png)
+I built the track using duct-tape and trained the model with 60 images. I had to repeat the training a lot of times to get the prediction correct for the steering. The track is too tight for the car as of now. I am planning to build a better track in the future to test it out even better.
+
+
