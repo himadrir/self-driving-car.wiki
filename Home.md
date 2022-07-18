@@ -53,4 +53,8 @@ I ran the examples to test the hardware, which worked without any issue. Next wa
 ![ui photo](https://user-images.githubusercontent.com/89988896/178184060-51fa2f54-8b4d-4ca5-bd97-d6b4964f3ad1.png)
 I built the track using duct-tape and trained the model with 60 images. I had to repeat the training a lot of times to get the prediction correct for the steering. The track is too tight for the car as of now. I am planning to build a better track in the future to test it out even better.
 
+<br /> So after couple of training runs this was the result obtained:
+<br />You can checkout the video [here](https://youtu.be/hiAmVhaoj1Y)
+
+
 
