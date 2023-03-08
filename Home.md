@@ -72,11 +72,11 @@ The Teensy accepts /cmd_vel topic from the ROS-Stack which makes up the HIGH-LEV
 
 Currently I am running **ROS Noetic** on a **NVIDIA Jetson Nano 4GB** with some swap memory enabled to prevent it from crashing due to low-memory. The sensors used are as follows:<br />
 
-1. [LD19 Lidar] (https://www.dfrobot.com/product-2610.html) <br />
+1. [LD19 Lidar](https://www.dfrobot.com/product-2610.html) <br />
 
-2. [Realsense D435i] (https://www.intelrealsense.com/depth-camera-d435i/) <br />
+2. [Realsense D435i](https://www.intelrealsense.com/depth-camera-d435i)<br />
 
-3. [WITMOTION IMU] (https://www.amazon.com/High-Precision-Accelerometer-Magnetometer-Triple-Axis-Inclinometer/dp/B08HD8HWRW/ref=pd_lpo_2?pd_rd_w=QLl7y&content-id=amzn1.sym.116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_p=116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_r=R17E8CJXPXYQ9KNPHGN3&pd_rd_wg=iaDGR&pd_rd_r=ec36db96-d20e-495d-a8ea-dafa9c403b03&pd_rd_i=B08HD8HWRW&psc=1) <br />
+3. [WITMOTION IMU](https://www.amazon.com/High-Precision-Accelerometer-Magnetometer-Triple-Axis-Inclinometer/dp/B08HD8HWRW/ref=pd_lpo_2?pd_rd_w=QLl7y&content-id=amzn1.sym.116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_p=116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_r=R17E8CJXPXYQ9KNPHGN3&pd_rd_wg=iaDGR&pd_rd_r=ec36db96-d20e-495d-a8ea-dafa9c403b03&pd_rd_i=B08HD8HWRW&psc=) <br />
 
 
 
