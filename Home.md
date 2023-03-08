@@ -56,8 +56,11 @@ I built the track using duct-tape and trained the model with 60 images. I had to
 <br /> So after couple of training runs this was the result obtained:
 <br />You can checkout the video [here](https://youtu.be/hiAmVhaoj1Y)
 
+<br />
+<br />
+<br />
 
-**UPDATE 08/03/20223:**<br />
+**UPDATE 08/03/20223: Its 2023!**<br />
 <br />
 Its been a while since I have updated anything on the wiki, but I have been working behind the scenes to get the car working with ROS. So here's the progress. I am basically dividing the car working into two parts: **LOW-LEVEL** and **HIGH-LEVEL** stuff. The LOW_LEVEL stuff includes controlling the motor, servo(and few WS2812 LEDs which I plan to use for debugging/status LEDs)
 <br />
