@@ -57,4 +57,21 @@ I built the track using duct-tape and trained the model with 60 images. I had to
 <br />You can checkout the video [here](https://youtu.be/hiAmVhaoj1Y)
 
 
+**UPDATE 08/03/20223:**<br />
+<br />
+Its been a while since I have updated anything on the wiki, but I have been working behind the scenes to get the car working with ROS. So here's the progress. I am basically dividing the car working into two parts: **LOW-LEVEL** and **HIGH-LEVEL** stuff. The LOW_LEVEL stuff includes controlling the motor, servo(and few WS2812 LEDs which I plan to use for debugging/status LEDs)
+<br />
+
+Currently the LOW-LEVEL node is run on a Teensy 4.0 running Ardunio. You can find the code for the node [here](https://github.com/himadrir/self-driving-car/blob/main/Arduino%20control%20node/ackermann_node/ackermann_node_v2.ino)
+The Teensy accepts /cmd_vel topic from the ROS-Stack which makes up the HIGH-LEVEL stuff(mentioned later). It uses linear x vel msgs to drive the motor and angualr z vel to drive the servo. In order to make sure the wheel moves at the given velocity a PID controller is implemented on the motor. The reported velocity and theta from servo(I am returning theta value from servo and not using angular z vel from the /cmd_vel topic as my servo is mechanically constrained and might not be able to go to a specified angle. Thus I am reporting back the theta value after the servo has moved) is used for raw odom from wheel calculation which is going to be fused with a IMU using the "robot_ekf_package" in ROS.
+
+<br />
+<br />
+**HIGH - LEVEL** <br />
+Currently I am running **ROS Noetic** on a **NVIDIA Jetson Nano 4GB** with some swap memory enabled to prevent it from crashing due to low-memory. The sensors used are as follows:<br />
+* [LD19 Lidar](https://www.dfrobot.com/product-2610.html)<br />
+* [Realsense D435i](https://www.intelrealsense.com/depth-camera-d435i/)<br />
+* [WITMOTION IMU](https://www.amazon.com/High-Precision-Accelerometer-Magnetometer-Triple-Axis-Inclinometer/dp/B08HD8HWRW/ref=pd_lpo_2?pd_rd_w=QLl7y&content-id=amzn1.sym.116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_p=116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_r=R17E8CJXPXYQ9KNPHGN3&pd_rd_wg=iaDGR&pd_rd_r=ec36db96-d20e-495d-a8ea-dafa9c403b03&pd_rd_i=B08HD8HWRW&psc=1)<br />
+
+
 
