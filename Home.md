@@ -83,10 +83,14 @@ Currently I am running **ROS Noetic** on a **NVIDIA Jetson Nano 4GB** with some 
 
 <br />
 **UPDATE 01/06/20223**
+
 <br />
 I made some good progress with running basic algorithm like WALL_FOLLOW. After running into many issues I decided to replace the teensy node with a VESC ESC. The VESC controls the servo and the brushless motor. It has a ROS package that can be easily interfaced. It also provides odometry which I plan to fuse with IMU data using the robot_localization package.
+
 <br />
-[WALL FOLLOW IN ACTION!](http://youtu.be/cOH1a4okqhw)
+[WALL FOLLOW IN ACTION](https://youtu.be/cOH1a4okqhw)
+
+<br />
 
 
 
