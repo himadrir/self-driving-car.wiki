@@ -81,6 +81,14 @@ Currently I am running **ROS Noetic** on a **NVIDIA Jetson Nano 4GB** with some 
 
 3. [WITMOTION IMU](https://www.amazon.com/High-Precision-Accelerometer-Magnetometer-Triple-Axis-Inclinometer/dp/B08HD8HWRW/ref=pd_lpo_2?pd_rd_w=QLl7y&content-id=amzn1.sym.116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_p=116f529c-aa4d-4763-b2b6-4d614ec7dc00&pf_rd_r=R17E8CJXPXYQ9KNPHGN3&pd_rd_wg=iaDGR&pd_rd_r=ec36db96-d20e-495d-a8ea-dafa9c403b03&pd_rd_i=B08HD8HWRW&psc=) <br />
 
+<br />
+**UPDATE 01/06/20223**
+<br />
+I made some good progress with running basic algorithm like WALL_FOLLOW. After running into many issues I decided to replace the teensy node with a VESC ESC. The VESC controls the servo and the brushless motor. It has a ROS package that can be easily interfaced. It also provides odometry which I plan to fuse with IMU data using the robot_localization package.
+<br />
+[WALL FOLLOW IN ACTION!](http://youtu.be/cOH1a4okqhw)
+
+
 
 
 
