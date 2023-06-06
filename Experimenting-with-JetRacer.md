@@ -1,12 +1,12 @@
 # Welcome to the self-driving-car wiki!
 
-## MOTIVATION FOR THIS PROJECT:**
+## Motivation for the project:**
 Being a hardcore F1 fan, cars intrigue me a lot. I came across JetRacer and F1Tenth competitions after some hours of digging looking for some car related project, which are basically autonomous car racing using various sensors like LiDAR, stereo camera, etc.
 
 https://f1tenth.org/ <br />
 https://github.com/NVIDIA-AI-IOT/jetracer <br />
 
-## WHAT'S UP SO FAR?
+## What's up so far?
 However the thing that held me back from building one asap was BUDGET. All of the list of parts, for both the type of cars run above 500$(about a 1000$+ from F1Tenth model and 650$ for JetRacer). However the project was too interesting to pass, something had to be done!
 The parts that costed the most was the car itself 450$-600$ for the recommended car(F1Tenth recommended setup). The Jetracer platform seemed too small to tinker around with later. A bit more digging let me to this awesome thing!<br />
 
@@ -20,7 +20,7 @@ I am using the Surpass Hobby 540 Brushed Motor+ESC combo from [here](https://rcp
 I already had a Jetson Nano 4gb along with its camera, so I decided to try the [JetRacer setup](https://github.com/NVIDIA-AI-IOT/jetracer/blob/master/docs/tamiya/bill_of_materials.md), as it required almost the same parts(other than few extras, RC multiplexer switch, I2C PWM driver).<br />
 In total the cost came around to be less than 200$. With the remaining electronics ordered I decided to take the car for a spin. I was pretty surprised the car held up well, I would say the worst damage was broken shafts, which luckily I had printed extras so no downtime for fun! 😄 
 
-### UPDATE 27/06/2022:<br />
+### Update 27/06/2022:<br />
 The electronics came before the start of this weekend so I could get building, yaaay! Well I hadn't figured this but the electronics would need some mounting and the mounting plates suggested as part of the JetRacer build would fit my car! Well time to design some mounting plates on SolidWorks with no idea how to use Solidworks! 😆
 Lots of YOUTUB-ING AND YOUTUB-ING we have something!<br />
 Final CAD for the mounting board looks something like this:
@@ -33,14 +33,14 @@ Revision of boards:
 ![IMG_1458](https://user-images.githubusercontent.com/89988896/176016548-19b4a47c-c38f-4a48-9bf2-231f03da7bb9.jpg)
 <br /> After 4 iteration I got almost how I wanted the mount to be. If I had a bit more SolidWorks experience would have really sped up the process from 12hrs to maybe couple of hours, and also I really need to get a digital calipers and not use a standard scale to measure everything 🤣 
 
-### UPDATE 29/06/2022:<br />
+### Update 29/06/2022:<br />
 <br />
 ![IMG_1455](https://user-images.githubusercontent.com/89988896/176365991-55cddabf-e3d7-4235-b5c5-426831faefc3.jpg)
 So everything together looks good! I had few parts off a Sparkfun qwiic kit left which I used to rewire to get the I2C connection for the servo multiplexer that the Jetson will use to control the servo(for steering) and the motor(for throttle). For now I'll be using the JetRacer software for the Jetson to test the system. So the next tasks would be primarily:<br />
 * Design mount for the IMX219-MIPI-camera 
 * Get JetRacer example running
 
-### UPDATE 10/07/2022:<br />
+### Update 10/07/2022:<br />
 It has been a while since I posted an update. A lot of things were done.<br />
 ![jetson cam mount](https://user-images.githubusercontent.com/89988896/178183559-1e716d5e-b0f6-4f70-b19f-9582179734cd.png)
 <br />
