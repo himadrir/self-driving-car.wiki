@@ -1,6 +1,6 @@
 # Welcome to the self-driving-car wiki!
 
-## Motivation for the project:**
+## Motivation for the project:
 Being a hardcore F1 fan, cars intrigue me a lot. I came across JetRacer and F1Tenth competitions after some hours of digging looking for some car related project, which are basically autonomous car racing using various sensors like LiDAR, stereo camera, etc.
 
 https://f1tenth.org/ <br />
