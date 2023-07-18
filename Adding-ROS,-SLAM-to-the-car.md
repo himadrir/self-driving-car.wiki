@@ -35,5 +35,4 @@ Wall follow video:<br />
 Localization video:<br />
 [![AMCL](https://github.com/himadrir/self-driving-car/assets/89988896/e328b4fa-7d3e-4ebb-bb9b-48684b5b06fe)](//www.youtube.com/watch?v=8LbbMOwFnlw)<br />
 
-Follow the gap: <br />
-[![FOLLOW THE GAP]()](//www.youtube.com/watch?v=AjzJz3spivQ) <br />
+[![FOLLOW THE GAP](https://github.com/himadrir/self-driving-car/assets/89988896/b5ba37cd-3c58-4b99-ba35-d69bcebd7007)](//www.youtube.com/watch?v=AjzJz3spivQ) <br />
