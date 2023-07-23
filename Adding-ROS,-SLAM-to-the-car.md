@@ -36,3 +36,7 @@ Localization video:<br />
 [![AMCL](https://github.com/himadrir/self-driving-car/assets/89988896/e328b4fa-7d3e-4ebb-bb9b-48684b5b06fe)](//www.youtube.com/watch?v=8LbbMOwFnlw)<br />
 
 [![FOLLOW THE GAP](https://github.com/himadrir/self-driving-car/assets/89988896/69ce1e2e-c99a-4aae-8219-c4a20c8f161d)](//www.youtube.com/watch?v=AjzJz3spivQ) <br />
+
+## Update 23/07/23: Adding safety node, battery meter<br />
+* Using the [lecture series from here](https://f1tenth-coursekit.readthedocs.io/en/latest/lectures/ModuleA/lecture02.html) I implemented a automatic braking node, that constantly scans the range data and calculates TTC or time-to-collision. If the TTC goes below a threshold the car is forced into a e-stop
+* After managing to kill 2 out of 4 LiPos that I have due to excessive running and not paying attention to the voltage I decided to build a battery meter that would connect to the Jetson via rosserial. The battery meter consist of an Arduino Every and 4 voltage dividers. Current sensor will be added after the basic implementation is completed.
